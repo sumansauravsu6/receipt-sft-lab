@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this project in research, please cite it using this metadata."
+title: "Receipt SFT Lab"
+type: software
+authors:
+  - family-names: "Saurav"
+    given-names: "Suman"
+repository-code: "https://github.com/sumansauravsu6/receipt-sft-lab"
+license: "MIT"
+version: "0.1.0"
+date-released: "2026-12-02"
+abstract: >-
+  An evidence-first receipt extraction experiment comparing supervised
+  fine-tuning, deterministic rules, prompted language models, and
+  retrieval-assisted examples.
+keywords:
+  - supervised-fine-tuning
+  - receipt-extraction
+  - document-ai
+  - flan-t5
+  - evaluation

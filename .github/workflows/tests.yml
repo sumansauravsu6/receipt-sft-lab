@@ -1,0 +1,28 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          sed '/^torch==/d' requirements.txt > requirements-ci.txt
+          python -m pip install -r requirements-ci.txt
+      - name: Run tests
+        run: python -m pytest -q
+      - name: Compile Python sources
+        run: python -m compileall -q app.py receipt_lab.py expanded_experiment.py
