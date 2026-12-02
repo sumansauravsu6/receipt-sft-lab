@@ -92,12 +92,6 @@ sequential extraction time was about 0.64 seconds per receipt for the
 fine-tuned model, excluding OCR and model loading; it is not a production
 latency benchmark. Compute cost and labeling cost were not measured.
 
-Possible resume wording (include the caveat in a project description):
-
-> Fine-tuned FLAN-T5 for receipt amount extraction and benchmarked against rules
-> and prompted baselines; achieved 79/91 exact matches versus 65/91 for rules
-> on a filtered CORD test split using annotated OCR.
-
 ## What the experiment measures
 
 - Dataset: [CORD v0](https://github.com/clovaai/cord), 1,000 annotated Indonesian

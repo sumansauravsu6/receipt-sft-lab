@@ -16,7 +16,7 @@ the demo.
 - Research into supervised fine-tuning for narrow document extraction.
 - Comparison with deterministic extraction rules and prompted baselines.
 - Local prototyping with human review.
-- Education and résumé demonstration.
+- Education and reproducibility demonstrations.
 
 ## Out-of-scope use
 
